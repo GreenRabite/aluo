@@ -18,7 +18,7 @@ export default function Page() {
         <Link href={resumeRoute()}>Resume</Link>
       </Box>
       <Box>
-        <Link href={animeRoute()}>Resume</Link>
+        <Link href={animeRoute()}>Anime</Link>
       </Box>
     </Box>
   );
