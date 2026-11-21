@@ -1,19 +1,12 @@
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Head from "next/head";
 import {
   Box,
+  Button,
   Heading,
-  Flex,
   Image,
   Link,
   Text,
-  Table,
-  TableContainer,
-  Tbody,
-  Td,
-  Th,
-  Thead,
-  Tr,
 } from "@chakra-ui/react";
 import animeDetails from "src/data/anime-details.json";
 
@@ -133,75 +126,141 @@ const anime: { title: keyof typeof animeDetails; originalRanks: number[] }[] = [
   { title: "The Fragrant Flower Blooms with Dignity", originalRanks: [196] },
 ];
 
+const PAGE_SIZE = 20;
+
 export default function AnimePage() {
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const loadMoreRef = useRef<HTMLDivElement>(null);
+  const hasMore = visibleCount < anime.length;
+
+  useEffect(() => {
+    const target = loadMoreRef.current;
+    if (!hasMore || !target || typeof IntersectionObserver === "undefined") {
+      return;
+    }
+
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        observer.disconnect();
+        setVisibleCount((count) => Math.min(count + PAGE_SIZE, anime.length));
+      }
+    });
+
+    observer.observe(target);
+    return () => observer.disconnect();
+  }, [hasMore, visibleCount]);
+
   return (
-    <Box as="main" p={{ base: 4, md: "3em" }}>
+    <Box as="main" px={{ base: 4, md: 8 }} py={{ base: 6, md: 12 }} maxW="1200px" mx="auto">
       <Head>
         <title>Anime | Rabite</title>
       </Head>
-      <Heading as="h1" size="2xl" mb="20px" id="anime-heading">
+      <Heading as="h1" size={{ base: "xl", md: "2xl" }} mb={6} id="anime-heading">
         Anime
       </Heading>
-      <TableContainer>
-        <Table variant="simple" aria-labelledby="anime-heading">
-          <Thead>
-            <Tr>
-              <Th scope="col" isNumeric>Grouped rank</Th>
-              <Th scope="col">Anime / franchise</Th>
-              <Th scope="col">Original ranks</Th>
-            </Tr>
-          </Thead>
-          <Tbody>
-            {anime.map(({ title, originalRanks }, index) => (
-              <Tr key={title} verticalAlign="top">
-                <Td isNumeric>{index + 1}</Td>
-                <Td whiteSpace="normal" minW={{ base: "280px", md: "420px" }}>
-                  <Flex gap={4} align="flex-start">
-                    <Image
-                      src={animeDetails[title].image}
-                      alt={`${title} cover`}
-                      width="72px"
-                      height="104px"
-                      flexShrink={0}
-                      objectFit="cover"
-                      borderRadius="md"
-                      loading="lazy"
-                      decoding="async"
-                      fallback={
-                        <Box
-                          width="72px"
-                          height="104px"
-                          flexShrink={0}
-                          bg="gray.100"
-                          borderRadius="md"
-                          display="grid"
-                          placeItems="center"
-                          fontSize="xs"
-                          color="gray.600"
-                          textAlign="center"
-                        >
-                          No cover
-                        </Box>
-                      }
-                    />
-                    <Box maxW="640px">
-                      <Link href={animeDetails[title].sourceUrl} isExternal color="teal.700">
-                        {index < 10 ? <strong>{title}</strong> : title}
-                      </Link>
-                      <Text mt={2} fontSize="sm" lineHeight="tall" color="gray.600">
-                        {animeDetails[title].excerpt}
-                      </Text>
-                    </Box>
-                  </Flex>
-                </Td>
-                <Td whiteSpace="normal" minW="180px">
-                  {originalRanks.join(", ")}
-                </Td>
-              </Tr>
-            ))}
-          </Tbody>
-        </Table>
-      </TableContainer>
+      <Box as="ol" aria-labelledby="anime-heading" listStyleType="none" m={0} p={0}>
+        {anime.slice(0, visibleCount).map(({ title, originalRanks }, index) => (
+          <Box
+            as="li"
+            key={title}
+            display="grid"
+            gridTemplateColumns={{ base: "minmax(0, 1fr)", md: "56px minmax(0, 1fr) 150px" }}
+            gap={{ base: 3, md: 5 }}
+            p={{ base: 4, md: 5 }}
+            mb={4}
+            borderWidth="1px"
+            borderRadius="lg"
+          >
+            <Text fontWeight="bold" color="gray.600" fontSize="sm">
+              <Box as="span" display={{ base: "inline", md: "none" }}>Rank </Box>
+              #{index + 1}
+            </Text>
+            <Box
+              display="grid"
+              gridTemplateColumns={{ base: "64px minmax(0, 1fr)", md: "72px minmax(0, 1fr)" }}
+              columnGap={4}
+              rowGap={3}
+              alignItems="start"
+              minW={0}
+            >
+              <Image
+                src={animeDetails[title].image}
+                alt={`${title} cover`}
+                width={{ base: "64px", md: "72px" }}
+                height={{ base: "92px", md: "104px" }}
+                gridRow={{ md: "1 / 3" }}
+                objectFit="cover"
+                borderRadius="md"
+                loading="lazy"
+                decoding="async"
+                fallback={
+                  <Box
+                    width={{ base: "64px", md: "72px" }}
+                    height={{ base: "92px", md: "104px" }}
+                    gridRow={{ md: "1 / 3" }}
+                    bg="gray.100"
+                    borderRadius="md"
+                    display="grid"
+                    placeItems="center"
+                    fontSize="xs"
+                    color="gray.600"
+                    textAlign="center"
+                  >
+                    No cover
+                  </Box>
+                }
+              />
+              <Link
+                href={animeDetails[title].sourceUrl}
+                isExternal
+                color="teal.700"
+                minH="44px"
+                display="flex"
+                alignItems="center"
+                overflowWrap="anywhere"
+                fontSize={{ base: "md", md: "lg" }}
+                lineHeight="short"
+              >
+                {index < 10 ? <strong>{title}</strong> : title}
+              </Link>
+              <Text
+                gridColumn={{ base: "1 / -1", md: "2" }}
+                fontSize="sm"
+                lineHeight="tall"
+                color="gray.600"
+              >
+                {animeDetails[title].excerpt}
+              </Text>
+            </Box>
+            <Box minW={0} borderTopWidth={{ base: "1px", md: 0 }} pt={{ base: 3, md: 0 }}>
+              <Text fontSize="xs" fontWeight="semibold" color="gray.500" mb={1}>
+                Original ranks
+              </Text>
+              <Text fontSize="sm" color="gray.600" overflowWrap="anywhere">
+                {originalRanks.join(", ")}
+              </Text>
+            </Box>
+          </Box>
+        ))}
+      </Box>
+      <Box mt={6} textAlign="center">
+        <Text role="status" fontSize="sm" color="gray.600">
+          Showing {Math.min(visibleCount, anime.length)} of {anime.length} entries
+        </Text>
+        {hasMore && (
+          <Box ref={loadMoreRef} mt={3}>
+            <Button
+              width={{ base: "full", md: "auto" }}
+              minH="44px"
+              onClick={() =>
+                setVisibleCount((count) => Math.min(count + PAGE_SIZE, anime.length))
+              }
+            >
+              Load more anime
+            </Button>
+          </Box>
+        )}
+      </Box>
     </Box>
   );
 }
