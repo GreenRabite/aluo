@@ -1,7 +1,16 @@
+import { PHASE_DEVELOPMENT_SERVER } from "next/constants.js";
+
 /** @type {import('next').NextConfig} */
-const nextConfig = {
-  output: "export", // Outputs a Single-Page Application (SPA).
-  distDir: "./dist", // Changes the build output directory to `./dist/`.
+const productionConfig = {
+  output: "export",
+  distDir: "./dist",
 };
 
-export default nextConfig;
+export default function nextConfig(phase) {
+  // Keep the dev cache separate from production build and static export files.
+  if (phase === PHASE_DEVELOPMENT_SERVER) {
+    return { distDir: ".next-dev" };
+  }
+
+  return productionConfig;
+}

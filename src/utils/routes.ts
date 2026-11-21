@@ -17,3 +17,7 @@ export const cardsRoute = () => {
 export const resumeRoute = () => {
   return `${baseRoute()}/resume`;
 };
+
+export const animeRoute = () => {
+  return `${baseRoute()}/anime`;
+};

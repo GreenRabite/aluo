@@ -1,6 +1,6 @@
 import React from 'react';
 import { Heading, Box, Link } from "@chakra-ui/react";
-import { gamesRoute, cardsRoute, resumeRoute } from "src/utils/routes";
+import { gamesRoute, cardsRoute, resumeRoute, animeRoute } from "src/utils/routes";
 
 export default function Page() {
   return (
@@ -16,6 +16,9 @@ export default function Page() {
       </Box>
       <Box>
         <Link href={resumeRoute()}>Resume</Link>
+      </Box>
+      <Box>
+        <Link href={animeRoute()}>Resume</Link>
       </Box>
     </Box>
   );
