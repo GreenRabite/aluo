@@ -4,7 +4,6 @@ import {
   Box,
   Button,
   Heading,
-  Image,
   Link,
   Popover,
   PopoverTrigger,
@@ -21,12 +20,14 @@ import {
   Text,
 } from "@chakra-ui/react";
 import type { GetStaticProps } from "next";
+import AnimeCoverGallery from "src/components/AnimeCoverGallery";
 
 type FormatTitle = {
   id: number;
   title: string;
   url: string;
   rank: number;
+  image: string | null;
 };
 
 type AnimeListEntry = {
@@ -70,6 +71,7 @@ export const getStaticProps: GetStaticProps<AnimePageProps> = async () => {
             titles: franchise.anime.filter((entry) => (entry.type ?? "Other") === type)
               .map((entry) => ({
                 id: entry.mal_id,
+                image: entry.image_url,
                 title: entry.title_english || entry.title,
                 url: entry.url,
                 rank: entry.ranking_snapshot.rank,
@@ -226,32 +228,10 @@ export default function AnimePage({ anime }: AnimePageProps) {
               alignItems="start"
               minW={0}
             >
-              <Image
-                src={image ?? undefined}
-                alt={`${title} cover`}
-                width={{ base: "64px", md: "72px" }}
-                height={{ base: "92px", md: "104px" }}
-                gridRow={{ md: "1 / 3" }}
-                objectFit="cover"
-                borderRadius="md"
-                loading="lazy"
-                decoding="async"
-                fallback={
-                  <Box
-                    width={{ base: "64px", md: "72px" }}
-                    height={{ base: "92px", md: "104px" }}
-                    gridRow={{ md: "1 / 3" }}
-                    bg="gray.100"
-                    borderRadius="md"
-                    display="grid"
-                    placeItems="center"
-                    fontSize="xs"
-                    color="gray.600"
-                    textAlign="center"
-                  >
-                    No cover
-                  </Box>
-                }
+              <AnimeCoverGallery
+                title={title}
+                image={image}
+                covers={formats.flatMap((format) => format.titles).sort((a, b) => a.rank - b.rank)}
               />
               <Link
                 href={sourceUrl}
