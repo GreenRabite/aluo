@@ -6,129 +6,169 @@ import {
   Heading,
   Image,
   Link,
+  Popover,
+  PopoverTrigger,
+  PopoverBody,
+  PopoverCloseButton,
+  PopoverContent,
+  PopoverHeader,
+  Table,
+  Thead,
+  Tbody,
+  Tr,
+  Th,
+  Td,
   Text,
 } from "@chakra-ui/react";
-import animeDetails from "src/data/anime-details.json";
+import type { GetStaticProps } from "next";
 
-const anime: { title: keyof typeof animeDetails; originalRanks: number[] }[] = [
-  { title: "Frieren: Beyond Journey’s End", originalRanks: [1, 35] },
-  { title: "Fullmetal Alchemist", originalRanks: [2] },
-  { title: "Steins;Gate", originalRanks: [3, 140, 200] },
-  { title: "Attack on Titan", originalRanks: [4, 30, 33, 41, 45, 90, 129, 143] },
-  { title: "Chainsaw Man", originalRanks: [5] },
-  { title: "Gintama", originalRanks: [6, 7, 12, 13, 15, 19, 27, 28, 39, 47, 152, 160, 194] },
-  { title: "Re:Zero", originalRanks: [8] },
-  { title: "Hunter x Hunter", originalRanks: [9] },
-  { title: "JoJo’s Bizarre Adventure", originalRanks: [10, 123, 161, 162] },
-  { title: "Legend of the Galactic Heroes", originalRanks: [11] },
-  { title: "One Piece", originalRanks: [14, 62] },
-  { title: "Bleach", originalRanks: [16, 40, 69, 84] },
-  { title: "Kaguya-sama: Love Is War", originalRanks: [17, 66, 111, 169] },
-  { title: "Clannad", originalRanks: [18] },
-  { title: "A Silent Voice", originalRanks: [20] },
-  { title: "Code Geass", originalRanks: [21, 63] },
-  { title: "Fruits Basket", originalRanks: [22, 151] },
-  { title: "The Apothecary Diaries", originalRanks: [23, 32, 117] },
-  { title: "Monster", originalRanks: [24] },
-  { title: "March Comes in Like a Lion", originalRanks: [25] },
-  { title: "Black Clover", originalRanks: [26] },
-  { title: "Monogatari", originalRanks: [29, 43, 50, 98, 134, 198] },
-  { title: "Kingdom", originalRanks: [31, 58, 59, 85] },
-  { title: "Ashita no Joe", originalRanks: [34] },
-  { title: "Vinland Saga", originalRanks: [36, 46] },
-  { title: "Your Name", originalRanks: [37] },
-  { title: "Violet Evergarden", originalRanks: [38, 68] },
-  { title: "Hajime no Ippo", originalRanks: [42, 79, 110] },
-  { title: "Mob Psycho 100", originalRanks: [44, 60, 172] },
-  { title: "Haikyu!!", originalRanks: [48, 104, 109, 133] },
-  { title: "Spirited Away", originalRanks: [49] },
-  { title: "Cowboy Bebop", originalRanks: [51] },
-  { title: "86", originalRanks: [52] },
-  { title: "Sound! Euphonium", originalRanks: [53] },
-  { title: "Takopi’s Original Sin", originalRanks: [54] },
-  { title: "Bocchi the Rock!", originalRanks: [55] },
-  { title: "Orb: On the Movements of the Earth", originalRanks: [56] },
-  { title: "Jiyi Guanli Ju (2026)", originalRanks: [57] },
-  { title: "Mushishi", originalRanks: [61, 77, 88, 125, 149] },
-  { title: "My Hero Academia", originalRanks: [64] },
-  { title: "Ikoku Nikki", originalRanks: [65] },
-  { title: "Slam Dunk", originalRanks: [67, 139] },
-  { title: "Rurouni Kenshin", originalRanks: [70] },
-  { title: "Link Click / Shiguang Dailiren", originalRanks: [71, 115, 199] },
-  { title: "Shouwa Genroku Rakugo Shinjuu", originalRanks: [72, 146] },
-  { title: "Great Teacher Onizuka", originalRanks: [73] },
-  { title: "Lord of Mysteries / Guimi Zhi Zhu", originalRanks: [74, 108] },
-  { title: "Jujutsu Kaisen", originalRanks: [75, 124, 177] },
-  { title: "Demon Slayer", originalRanks: [76, 92, 148] },
-  { title: "The Dangers in My Heart", originalRanks: [78] },
-  { title: "Howl’s Moving Castle", originalRanks: [80] },
-  { title: "Princess Mononoke", originalRanks: [81] },
-  { title: "Uma Musume", originalRanks: [82, 102, 132] },
-  { title: "Oshi no Ko", originalRanks: [83, 156, 175] },
-  { title: "The Legend of Luo Xiaohei", originalRanks: [86] },
-  { title: "To Be Hero X", originalRanks: [87] },
-  { title: "Mushoku Tensei: Jobless Reincarnation", originalRanks: [89, 126] },
-  { title: "Gurren Lagann", originalRanks: [91, 107] },
-  { title: "Your Lie in April", originalRanks: [93] },
-  { title: "Chiikawa", originalRanks: [94] },
-  { title: "Cyberpunk: Edgerunners", originalRanks: [95] },
-  { title: "Fate", originalRanks: [96, 147, 193] },
-  { title: "Mo Dao Zu Shi", originalRanks: [97, 197] },
-  { title: "Natsume’s Book of Friends", originalRanks: [99, 114, 131, 135, 136, 150] },
-  { title: "Ping Pong the Animation", originalRanks: [100] },
-  { title: "Heaven Official’s Blessing / Tian Guan Cifu", originalRanks: [101, 187, 188] },
-  { title: "Death Note", originalRanks: [103] },
-  { title: "Made in Abyss", originalRanks: [105, 118, 120] },
-  { title: "Odd Taxi", originalRanks: [106] },
-  { title: "Berserk", originalRanks: [112] },
-  { title: "Look Back", originalRanks: [113] },
-  { title: "Bungo Stray Dogs", originalRanks: [116] },
-  { title: "The Melancholy of Haruhi Suzumiya", originalRanks: [119] },
-  { title: "Rascal Does Not Dream", originalRanks: [121] },
-  { title: "Delicious in Dungeon / Dungeon Meshi", originalRanks: [122] },
-  { title: "Nana", originalRanks: [127] },
-  { title: "Evangelion", originalRanks: [128, 130] },
-  { title: "Wolf Children", originalRanks: [137] },
-  { title: "Perfect Blue", originalRanks: [138] },
-  { title: "Grave of the Fireflies", originalRanks: [141] },
-  { title: "I Want to Eat Your Pancreas", originalRanks: [142] },
-  { title: "The Tatami Galaxy", originalRanks: [144] },
-  { title: "Battle Through the Heavens / Doupo Cangqiong", originalRanks: [145, 158] },
-  { title: "Nippon Sangoku", originalRanks: [153] },
-  { title: "Samurai Champloo", originalRanks: [154] },
-  { title: "Revue Starlight", originalRanks: [155] },
-  { title: "Bakuman", originalRanks: [157] },
-  { title: "A Record of a Mortal’s Journey to Immortality", originalRanks: [159] },
-  { title: "Ghost in the Shell", originalRanks: [163] },
-  { title: "Puella Magi Madoka Magica", originalRanks: [164] },
-  { title: "You and I Are Polar Opposites", originalRanks: [165] },
-  { title: "Dr. Stone", originalRanks: [166] },
-  { title: "Given", originalRanks: [167] },
-  { title: "Grand Blue", originalRanks: [168, 195] },
-  { title: "The Garden of Sinners / Kara no Kyoukai", originalRanks: [170] },
-  { title: "A Place Further Than the Universe", originalRanks: [171] },
-  { title: "Solo Leveling", originalRanks: [173] },
-  { title: "Laid-Back Camp", originalRanks: [174] },
-  { title: "Aria", originalRanks: [176] },
-  { title: "Ranking of Kings", originalRanks: [178] },
-  { title: "Space Brothers", originalRanks: [179] },
-  { title: "Nichijou", originalRanks: [180] },
-  { title: "One Punch Man", originalRanks: [181] },
-  { title: "Renegade Immortal / Xian Ni", originalRanks: [182] },
-  { title: "Assassination Classroom", originalRanks: [183] },
-  { title: "Chihayafuru", originalRanks: [184] },
-  { title: "Rainbow", originalRanks: [185] },
-  { title: "Summer Time Rendering", originalRanks: [186] },
-  { title: "Witch Hat Atelier", originalRanks: [189] },
-  { title: "The Promised Neverland", originalRanks: [190] },
-  { title: "Yu Yu Hakusho", originalRanks: [191] },
-  { title: "Banana Fish", originalRanks: [192] },
-  { title: "The Fragrant Flower Blooms with Dignity", originalRanks: [196] },
-];
+type FormatTitle = {
+  id: number;
+  title: string;
+  url: string;
+  rank: number;
+};
+
+type AnimeListEntry = {
+  id: string;
+  title: string;
+  image: string | null;
+  excerpt: string;
+  sourceUrl: string;
+  formats: { type: string; titles: FormatTitle[] }[];
+  weightedScore: number | null;
+  ratingVotes: number;
+};
+
+type AnimePageProps = { anime: AnimeListEntry[] };
+
+export const getStaticProps: GetStaticProps<AnimePageProps> = async () => {
+  const { default: exportData } = await import("../../anime-export/franchises.json");
+  const { default: details } = await import("src/data/anime-details.json");
+  const presentationById = new Map(
+    Object.entries(details).map(([title, entry]) => [entry.franchise_id, { title, ...entry }])
+  );
+  const anime = [...exportData.franchises]
+    .sort((a, b) =>
+      (b.weighted_score ?? -1) - (a.weighted_score ?? -1) || a.best_rank - b.best_rank
+    )
+    .map((franchise): AnimeListEntry => {
+      const representative = franchise.anime[0];
+      const presentation = presentationById.get(franchise.franchise_id);
+      const synopsis = representative.synopsis ?? "";
+      return {
+        id: franchise.franchise_id,
+        title: presentation?.title ?? franchise.name,
+        image: presentation?.image ?? representative.image_url,
+        excerpt: presentation?.excerpt ?? (synopsis.length > 260
+          ? synopsis.slice(0, 257).trimEnd() + "…"
+          : synopsis),
+        sourceUrl: representative.url,
+        formats: [...new Set(franchise.anime.map((entry) => entry.type ?? "Other"))]
+          .map((type) => ({
+            type,
+            titles: franchise.anime.filter((entry) => (entry.type ?? "Other") === type)
+              .map((entry) => ({
+                id: entry.mal_id,
+                title: entry.title_english || entry.title,
+                url: entry.url,
+                rank: entry.ranking_snapshot.rank,
+              }))
+              .sort((a, b) => a.rank - b.rank),
+          })),
+        weightedScore: franchise.weighted_score,
+        ratingVotes: franchise.total_rating_votes,
+      };
+    });
+  return { props: { anime } };
+};
 
 const PAGE_SIZE = 20;
+const voteFormatter = new Intl.NumberFormat("en-US", {
+  notation: "compact",
+  maximumFractionDigits: 1,
+});
 
-export default function AnimePage() {
+function FormatBadge({ type, titles, franchise }: {
+  type: string;
+  titles: FormatTitle[];
+  franchise: string;
+}) {
+  const [hovered, setHovered] = useState(false);
+  const [pinned, setPinned] = useState(false);
+  const leaveTimer = useRef<ReturnType<typeof setTimeout>>();
+  const isOpen = hovered || pinned;
+  const close = () => { setHovered(false); setPinned(false); };
+
+  useEffect(() => () => clearTimeout(leaveTimer.current), []);
+
+  return (
+    <Box
+      display="inline-block"
+      onKeyDown={(event) => {
+        if (event.key === "Escape") close();
+      }}
+      onBlur={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget as Node | null)) close();
+      }}
+      onMouseEnter={() => {
+        clearTimeout(leaveTimer.current);
+        setHovered(true);
+      }}
+      onMouseLeave={() => {
+        leaveTimer.current = setTimeout(() => setHovered(false), 150);
+      }}
+    >
+      <Popover isOpen={isOpen} onClose={close} autoFocus={false}
+        returnFocusOnClose={false} placement="bottom-end" isLazy>
+        <PopoverTrigger>
+          <Button
+            size="xs"
+            colorScheme="teal"
+            variant="outline"
+            aria-label={`Show ${type} titles for ${franchise}`}
+            aria-expanded={isOpen}
+            onClick={(event) => {
+              event.preventDefault();
+              if (pinned) close();
+              else setPinned(true);
+            }}
+          >
+            {type}
+          </Button>
+        </PopoverTrigger>
+        <PopoverContent width="400px" maxW="calc(100vw - 32px)">
+          <PopoverHeader fontWeight="semibold" pr={8}>{type} titles</PopoverHeader>
+          <PopoverCloseButton />
+          <PopoverBody maxH="240px" overflowY="auto">
+            <Table size="sm" aria-label={`${type} titles for ${franchise}`}>
+              <Thead>
+                <Tr>
+                  <Th px={2} whiteSpace="nowrap">Original rank</Th>
+                  <Th px={2}>Title</Th>
+                </Tr>
+              </Thead>
+              <Tbody>
+                {titles.map(({ id, title, url, rank }) => (
+                  <Tr key={id}>
+                    <Td px={2} verticalAlign="top" whiteSpace="nowrap">#{rank}</Td>
+                    <Td px={2}>
+                      <Link href={url} isExternal color="teal.700" overflowWrap="anywhere">
+                        {title}
+                      </Link>
+                    </Td>
+                  </Tr>
+                ))}
+              </Tbody>
+            </Table>
+          </PopoverBody>
+        </PopoverContent>
+      </Popover>
+    </Box>
+  );
+}
+
+export default function AnimePage({ anime }: AnimePageProps) {
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const loadMoreRef = useRef<HTMLDivElement>(null);
   const hasMore = visibleCount < anime.length;
@@ -148,7 +188,7 @@ export default function AnimePage() {
 
     observer.observe(target);
     return () => observer.disconnect();
-  }, [hasMore, visibleCount]);
+  }, [hasMore, visibleCount, anime.length]);
 
   return (
     <Box as="main" px={{ base: 4, md: 8 }} py={{ base: 6, md: 12 }} maxW="1200px" mx="auto">
@@ -158,11 +198,14 @@ export default function AnimePage() {
       <Heading as="h1" size={{ base: "xl", md: "2xl" }} mb={6} id="anime-heading">
         Anime
       </Heading>
+      <Text fontSize="sm" color="gray.600" mb={6}>
+        Scores are weighted by rating votes across each franchise’s entries in the top 1,000.
+      </Text>
       <Box as="ol" aria-labelledby="anime-heading" listStyleType="none" m={0} p={0}>
-        {anime.slice(0, visibleCount).map(({ title, originalRanks }, index) => (
+        {anime.slice(0, visibleCount).map(({ id, title, image, excerpt, sourceUrl, formats, weightedScore, ratingVotes }, index) => (
           <Box
             as="li"
-            key={title}
+            key={id}
             display="grid"
             gridTemplateColumns={{ base: "minmax(0, 1fr)", md: "56px minmax(0, 1fr) 150px" }}
             gap={{ base: 3, md: 5 }}
@@ -184,7 +227,7 @@ export default function AnimePage() {
               minW={0}
             >
               <Image
-                src={animeDetails[title].image}
+                src={image ?? undefined}
                 alt={`${title} cover`}
                 width={{ base: "64px", md: "72px" }}
                 height={{ base: "92px", md: "104px" }}
@@ -211,7 +254,7 @@ export default function AnimePage() {
                 }
               />
               <Link
-                href={animeDetails[title].sourceUrl}
+                href={sourceUrl}
                 isExternal
                 color="teal.700"
                 minH="44px"
@@ -229,16 +272,25 @@ export default function AnimePage() {
                 lineHeight="tall"
                 color="gray.600"
               >
-                {animeDetails[title].excerpt}
+                {excerpt}
               </Text>
             </Box>
             <Box minW={0} borderTopWidth={{ base: "1px", md: 0 }} pt={{ base: 3, md: 0 }}>
               <Text fontSize="xs" fontWeight="semibold" color="gray.500" mb={1}>
-                Original ranks
+                Weighted score
               </Text>
-              <Text fontSize="sm" color="gray.600" overflowWrap="anywhere">
-                {originalRanks.join(", ")}
+              <Text fontSize="lg" fontWeight="bold" color="teal.700">
+                {weightedScore?.toFixed(2) ?? "N/A"}
+                <Box as="span" fontSize="sm" fontWeight="normal"> / 10</Box>
               </Text>
+              <Text fontSize="xs" color="gray.600" mb={3}>
+                {voteFormatter.format(ratingVotes).replace("K", "k")} rating votes
+              </Text>
+              <Box display="flex" flexWrap="wrap" gap={2}>
+                {formats.map(({ type, titles }) => (
+                  <FormatBadge key={type} type={type} titles={titles} franchise={title} />
+                ))}
+              </Box>
             </Box>
           </Box>
         ))}

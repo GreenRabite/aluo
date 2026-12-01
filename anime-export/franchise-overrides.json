@@ -1,0 +1,25 @@
+{
+  "method": "Reviewed franchise labels and merges for explicitly branded titles in the extracted MAL records. IDs refer to included anime; these rules supplement the relationship graph.",
+  "rules": [
+    {"name":"Gintama","anime_ids":[918,9735]},
+    {"name":"Fate","anime_ids":[10087,38084,34100]},
+    {"name":"Gundam","anime_ids":[81,53199]},
+    {"name":"Lupin III","anime_ids":[1430,27947,34021]},
+    {"name":"Pretty Cure","anime_ids":[54650,7645]},
+    {"name":"Macross","anime_ids":[3572,1088]},
+    {"name":"BanG Dream!","anime_ids":[54959,41781,37870,41462]},
+    {"name":"Uma Musume: Pretty Derby","anime_ids":[42941,58517]},
+    {"name":"IDOLiSH7","anime_ids":[36963,54118]},
+    {"name":"JoJo no Kimyou na Bouken","anime_ids":[20899]},
+    {"name":"Monogatari Series","anime_ids":[5081]},
+    {"name":"Re:Zero kara Hajimeru Isekai Seikatsu","anime_ids":[31240]},
+    {"name":"Hibike! Euphonium","anime_ids":[27989]},
+    {"name":"Girls & Panzer","anime_ids":[18617]},
+    {"name":"Love Live!","anime_ids":[24997]},
+    {"name":"Yuri!!! on Ice","anime_ids":[32995]},
+    {"name":"Yojouhan Shinwa Taikei","anime_ids":[7785]},
+    {"name":"Mononoke","anime_ids":[2246]},
+    {"name":"Luo Xiaohei Zhanji","anime_ids":[40211]},
+    {"name":"Wu Liuqi","anime_ids":[38409]}
+  ]
+}

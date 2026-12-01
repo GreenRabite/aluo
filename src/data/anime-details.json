@@ -1,567 +1,906 @@
 {
+  "86": {
+    "image": "/images/anime/116589.jpg",
+    "excerpt": "Young soldiers forced to pilot supposedly unmanned weapons fight a relentless war for a nation that denies their humanity.",
+    "sourceUrl": "https://anilist.co/anime/116589",
+    "franchise_id": "mal-group-41457",
+    "weighted_score": 8.52,
+    "total_rating_votes": 931726
+  },
   "Frieren: Beyond Journey’s End": {
     "image": "/images/anime/154587.jpg",
     "excerpt": "An elf mage outlives her heroic companions and begins a new journey to understand the brief lives they shared.",
-    "sourceUrl": "https://anilist.co/anime/154587"
+    "sourceUrl": "https://anilist.co/anime/154587",
+    "franchise_id": "mal-group-52991",
+    "weighted_score": 9.14,
+    "total_rating_votes": 1277512
   },
   "Fullmetal Alchemist": {
     "image": "/images/anime/5114.jpg",
     "excerpt": "Two brothers seek a way to restore their bodies after a forbidden alchemical experiment costs them dearly.",
-    "sourceUrl": "https://anilist.co/anime/5114"
+    "sourceUrl": "https://anilist.co/anime/5114",
+    "franchise_id": "mal-group-121",
+    "weighted_score": 8.81,
+    "total_rating_votes": 3378558
   },
   "Steins;Gate": {
     "image": "/images/anime/9253.jpg",
     "excerpt": "An eccentric inventor discovers messages can reach the past, turning his makeshift laboratory into the center of a time-travel crisis.",
-    "sourceUrl": "https://anilist.co/anime/9253"
+    "sourceUrl": "https://anilist.co/anime/9253",
+    "franchise_id": "mal-group-9253",
+    "weighted_score": 8.77,
+    "total_rating_votes": 2893696
   },
   "Attack on Titan": {
     "image": "/images/anime/16498.jpg",
     "excerpt": "When giant creatures breach humanity’s walls, young soldiers fight to survive and uncover the truth beyond their enclosed world.",
-    "sourceUrl": "https://anilist.co/anime/16498"
+    "sourceUrl": "https://anilist.co/anime/16498",
+    "franchise_id": "mal-group-16498",
+    "weighted_score": 8.68,
+    "total_rating_votes": 12898952
   },
   "Chainsaw Man": {
     "image": "/images/anime/127230.png",
     "excerpt": "An impoverished devil hunter merges with his chainsaw companion and enters a brutal world of monsters and uneasy alliances.",
-    "sourceUrl": "https://anilist.co/anime/127230"
+    "sourceUrl": "https://anilist.co/anime/127230",
+    "franchise_id": "mal-group-44511",
+    "weighted_score": 8.56,
+    "total_rating_votes": 1591187
   },
   "Gintama": {
     "image": "/images/anime/918.jpg",
     "excerpt": "A freelance samurai and his eccentric friends take odd jobs in an alien-occupied Japan where chaos is everyday business.",
-    "sourceUrl": "https://anilist.co/anime/918"
+    "sourceUrl": "https://anilist.co/anime/918",
+    "franchise_id": "mal-group-918",
+    "weighted_score": 8.84,
+    "total_rating_votes": 2268513
   },
   "Re:Zero": {
     "image": "/images/anime/21355.jpg",
     "excerpt": "Transported to another world, Subaru discovers that death sends him backward in time, leaving him alone with each failed attempt’s memories.",
-    "sourceUrl": "https://anilist.co/anime/21355"
+    "sourceUrl": "https://anilist.co/anime/21355",
+    "franchise_id": "mal-group-31240",
+    "weighted_score": 8.36,
+    "total_rating_votes": 3552959
   },
   "Hunter x Hunter": {
     "image": "/images/anime/11061.png",
     "excerpt": "Gon takes a dangerous licensing exam to follow his missing father, finding loyal friends and formidable rivals along the way.",
-    "sourceUrl": "https://anilist.co/anime/11061"
+    "sourceUrl": "https://anilist.co/anime/11061",
+    "franchise_id": "mal-group-136",
+    "weighted_score": 8.88,
+    "total_rating_votes": 2598394
   },
   "JoJo’s Bizarre Adventure": {
     "image": "/images/anime/14719.jpg",
     "excerpt": "Generations of the Joestar family confront supernatural enemies in a flamboyant saga of inherited rivalries and extraordinary powers.",
-    "sourceUrl": "https://anilist.co/anime/14719"
+    "sourceUrl": "https://anilist.co/anime/14719",
+    "franchise_id": "mal-group-20899",
+    "weighted_score": 8.37,
+    "total_rating_votes": 4587343
   },
   "Legend of the Galactic Heroes": {
     "image": "/images/anime/820.png",
     "excerpt": "Two gifted commanders on opposing sides of an interstellar war navigate military strategy, political ambition, and the costs of power.",
-    "sourceUrl": "https://anilist.co/anime/820"
+    "sourceUrl": "https://anilist.co/anime/820",
+    "franchise_id": "mal-group-820",
+    "weighted_score": 8.56,
+    "total_rating_votes": 195154
   },
   "One Piece": {
     "image": "/images/anime/21.jpg",
     "excerpt": "Luffy gathers an unconventional pirate crew and sails toward a legendary treasure, chasing freedom and the title of Pirate King.",
-    "sourceUrl": "https://anilist.co/anime/21"
+    "sourceUrl": "https://anilist.co/anime/21",
+    "franchise_id": "mal-group-21",
+    "weighted_score": 8.55,
+    "total_rating_votes": 2352667
   },
   "Bleach": {
     "image": "/images/anime/269.png",
     "excerpt": "A teenager who sees ghosts inherits a Soul Reaper’s duties and must protect the living from dangerous spirits.",
-    "sourceUrl": "https://anilist.co/anime/269"
+    "sourceUrl": "https://anilist.co/anime/269",
+    "franchise_id": "mal-group-269",
+    "weighted_score": 8.35,
+    "total_rating_votes": 2227451
   },
   "Kaguya-sama: Love Is War": {
     "image": "/images/anime/101921.jpg",
     "excerpt": "Two proud student leaders secretly like each other but turn romance into a contest to make the other confess first.",
-    "sourceUrl": "https://anilist.co/anime/101921"
+    "sourceUrl": "https://anilist.co/anime/101921",
+    "franchise_id": "mal-group-37999",
+    "weighted_score": 8.6,
+    "total_rating_votes": 3177992
   },
   "Clannad": {
     "image": "/images/anime/2167.jpg",
     "excerpt": "A disillusioned student befriends a girl repeating her school year, discovering new connections that reshape his outlook on family and belonging.",
-    "sourceUrl": "https://anilist.co/anime/2167"
+    "sourceUrl": "https://anilist.co/anime/2167",
+    "franchise_id": "mal-group-2167",
+    "weighted_score": 8.37,
+    "total_rating_votes": 1731922
   },
   "A Silent Voice": {
     "image": "/images/anime/20954.jpg",
     "excerpt": "A former bully seeks forgiveness from a deaf classmate in a story about isolation, remorse, and learning to reconnect.",
-    "sourceUrl": "https://anilist.co/anime/20954"
+    "sourceUrl": "https://anilist.co/anime/20954",
+    "franchise_id": "mal-group-28851",
+    "weighted_score": 8.93,
+    "total_rating_votes": 1844677
   },
   "Code Geass": {
     "image": "/images/anime/1575.jpg",
     "excerpt": "An exiled prince gains the power to command others and launches a masked rebellion against an occupying empire.",
-    "sourceUrl": "https://anilist.co/anime/1575"
+    "sourceUrl": "https://anilist.co/anime/1575",
+    "franchise_id": "mal-group-1575",
+    "weighted_score": 8.74,
+    "total_rating_votes": 3131254
   },
   "Fruits Basket": {
     "image": "/images/anime/105334.jpg",
     "excerpt": "A kindhearted orphan moves in with a family whose members transform into zodiac animals, uncovering the pain behind their curse.",
-    "sourceUrl": "https://anilist.co/anime/105334"
+    "sourceUrl": "https://anilist.co/anime/105334",
+    "franchise_id": "mal-group-38680",
+    "weighted_score": 8.48,
+    "total_rating_votes": 1113281
   },
   "The Apothecary Diaries": {
     "image": "/images/anime/161645.jpg",
     "excerpt": "A palace servant with a gift for medicine solves poisonings and other mysteries amid the intrigues of the imperial court.",
-    "sourceUrl": "https://anilist.co/anime/161645"
+    "sourceUrl": "https://anilist.co/anime/161645",
+    "franchise_id": "mal-group-54492",
+    "weighted_score": 8.85,
+    "total_rating_votes": 869089
   },
   "Monster": {
     "image": "/images/anime/19.jpg",
     "excerpt": "A surgeon’s decision to save a young boy leads him into a disturbing investigation that challenges his belief in human goodness.",
-    "sourceUrl": "https://anilist.co/anime/19"
+    "sourceUrl": "https://anilist.co/anime/19",
+    "franchise_id": "mal-group-19",
+    "weighted_score": 8.9,
+    "total_rating_votes": 533417
   },
   "March Comes in Like a Lion": {
     "image": "/images/anime/21366.jpg",
     "excerpt": "A young professional shogi player struggles with loneliness and pressure while finding support in the warmth of three sisters’ home.",
-    "sourceUrl": "https://anilist.co/anime/21366"
+    "sourceUrl": "https://anilist.co/anime/21366",
+    "franchise_id": "mal-group-31646",
+    "weighted_score": 8.59,
+    "total_rating_votes": 524881
   },
   "Black Clover": {
     "image": "/images/anime/97940.png",
     "excerpt": "Born without magic, Asta pursues the title of Wizard King alongside a gifted rival in a world defined by magical power.",
-    "sourceUrl": "https://anilist.co/anime/97940"
+    "sourceUrl": "https://anilist.co/anime/97940",
+    "franchise_id": "mal-group-34572",
+    "weighted_score": 8.15,
+    "total_rating_votes": 1174406
   },
   "Monogatari": {
     "image": "/images/anime/5081.jpg",
     "excerpt": "After surviving a vampire encounter, a high school student helps girls whose personal troubles take strange supernatural forms.",
-    "sourceUrl": "https://anilist.co/anime/5081"
+    "sourceUrl": "https://anilist.co/anime/5081",
+    "franchise_id": "mal-group-5081",
+    "weighted_score": 8.36,
+    "total_rating_votes": 4077470
   },
   "Kingdom": {
     "image": "/images/anime/12031.png",
     "excerpt": "A servant boy dreams of becoming a great general as he is drawn into the wars and political struggles of ancient China.",
-    "sourceUrl": "https://anilist.co/anime/12031"
+    "sourceUrl": "https://anilist.co/anime/12031",
+    "franchise_id": "mal-group-17389",
+    "weighted_score": 8.6,
+    "total_rating_votes": 231689
   },
   "Ashita no Joe": {
     "image": "/images/anime/2402.jpg",
     "excerpt": "A troubled young drifter discovers boxing, finding purpose through a demanding mentor and an intense rivalry.",
-    "sourceUrl": "https://anilist.co/anime/2402"
+    "sourceUrl": "https://anilist.co/anime/2402",
+    "franchise_id": "mal-group-2402",
+    "weighted_score": 8.6,
+    "total_rating_votes": 59259
   },
   "Vinland Saga": {
     "image": "/images/anime/101348.jpg",
     "excerpt": "A young Viking joins the warriors responsible for his father’s death, pursuing revenge amid the struggle for England’s throne.",
-    "sourceUrl": "https://anilist.co/anime/101348"
+    "sourceUrl": "https://anilist.co/anime/101348",
+    "franchise_id": "mal-group-37521",
+    "weighted_score": 8.8,
+    "total_rating_votes": 1625740
   },
   "Your Name": {
     "image": "/images/anime/21519.png",
     "excerpt": "A country girl and a Tokyo boy mysteriously exchange bodies, forming a connection that sends them searching for one another.",
-    "sourceUrl": "https://anilist.co/anime/21519"
+    "sourceUrl": "https://anilist.co/anime/21519",
+    "franchise_id": "mal-group-32281",
+    "weighted_score": 8.82,
+    "total_rating_votes": 2124306
   },
   "Violet Evergarden": {
     "image": "/images/anime/21827.png",
     "excerpt": "A former child soldier becomes a letter writer, learning to understand grief, affection, and the emotions she could never express.",
-    "sourceUrl": "https://anilist.co/anime/21827"
+    "sourceUrl": "https://anilist.co/anime/21827",
+    "franchise_id": "mal-group-33352",
+    "weighted_score": 8.64,
+    "total_rating_votes": 2009284
   },
   "Hajime no Ippo": {
     "image": "/images/anime/263.png",
     "excerpt": "A bullied teenager discovers a talent for boxing and begins the demanding climb from nervous beginner to serious contender.",
-    "sourceUrl": "https://anilist.co/anime/263"
+    "sourceUrl": "https://anilist.co/anime/263",
+    "franchise_id": "mal-group-263",
+    "weighted_score": 8.6,
+    "total_rating_votes": 930520
   },
   "Mob Psycho 100": {
     "image": "/images/anime/21507.jpg",
     "excerpt": "A quiet boy with overwhelming psychic abilities tries to grow as a person while keeping his volatile emotions in check.",
-    "sourceUrl": "https://anilist.co/anime/21507"
+    "sourceUrl": "https://anilist.co/anime/21507",
+    "franchise_id": "mal-group-32182",
+    "weighted_score": 8.63,
+    "total_rating_votes": 3043793
   },
   "Haikyu!!": {
     "image": "/images/anime/20464.png",
     "excerpt": "An undersized but determined volleyball player joins a struggling school team and learns to turn rivalry into teamwork.",
-    "sourceUrl": "https://anilist.co/anime/20464"
+    "sourceUrl": "https://anilist.co/anime/20464",
+    "franchise_id": "mal-group-20583",
+    "weighted_score": 8.53,
+    "total_rating_votes": 4848863
   },
   "Spirited Away": {
     "image": "/images/anime/199.jpg",
     "excerpt": "Trapped in a realm of spirits, a young girl works in a magical bathhouse while searching for a way to save her parents.",
-    "sourceUrl": "https://anilist.co/anime/199"
+    "sourceUrl": "https://anilist.co/anime/199",
+    "franchise_id": "mal-group-199",
+    "weighted_score": 8.77,
+    "total_rating_votes": 1437328
   },
   "Cowboy Bebop": {
     "image": "/images/anime/1.png",
     "excerpt": "A mismatched crew of space bounty hunters chases unreliable paydays while their complicated pasts refuse to stay behind them.",
-    "sourceUrl": "https://anilist.co/anime/1"
-  },
-  "86": {
-    "image": "/images/anime/116589.jpg",
-    "excerpt": "Young soldiers forced to pilot supposedly unmanned weapons fight a relentless war for a nation that denies their humanity.",
-    "sourceUrl": "https://anilist.co/anime/116589"
+    "sourceUrl": "https://anilist.co/anime/1",
+    "franchise_id": "mal-group-1",
+    "weighted_score": 8.68,
+    "total_rating_votes": 1318409
   },
   "Sound! Euphonium": {
     "image": "/images/anime/20912.jpg",
     "excerpt": "A high school musician joins the concert band, where demanding rehearsals and complicated friendships test her commitment to performing.",
-    "sourceUrl": "https://anilist.co/anime/20912"
+    "sourceUrl": "https://anilist.co/anime/20912",
+    "franchise_id": "mal-group-27989",
+    "weighted_score": 8.21,
+    "total_rating_votes": 477968
   },
   "Takopi’s Original Sin": {
     "image": "/images/anime/185407.jpg",
     "excerpt": "A cheerful alien tries to help a lonely schoolgirl, only to discover that her suffering cannot be solved with magical gadgets.",
-    "sourceUrl": "https://anilist.co/anime/185407"
+    "sourceUrl": "https://anilist.co/anime/185407",
+    "franchise_id": "mal-group-60489",
+    "weighted_score": 8.73,
+    "total_rating_votes": 206712
   },
   "Bocchi the Rock!": {
     "image": "/images/anime/130003.png",
     "excerpt": "A painfully shy guitarist joins a band and slowly learns to connect with others through rehearsals, live shows, and friendship.",
-    "sourceUrl": "https://anilist.co/anime/130003"
+    "sourceUrl": "https://anilist.co/anime/130003",
+    "franchise_id": "mal-group-47917",
+    "weighted_score": 8.71,
+    "total_rating_votes": 516582
   },
   "Orb: On the Movements of the Earth": {
     "image": "/images/anime/151514.jpg",
     "excerpt": "In a society that punishes heresy, people risk their lives to investigate a forbidden possibility: that Earth moves around the sun.",
-    "sourceUrl": "https://anilist.co/anime/151514"
+    "sourceUrl": "https://anilist.co/anime/151514",
+    "franchise_id": "mal-group-52215",
+    "weighted_score": 8.72,
+    "total_rating_votes": 136089
   },
   "Jiyi Guanli Ju (2026)": {
     "image": "/images/anime/141953.png",
     "excerpt": "Searching for a way into the past, Guan Chao becomes trapped in the Memory Bureau and helps its agents confront corrupted memories.",
-    "sourceUrl": "https://anilist.co/anime/141953"
+    "sourceUrl": "https://anilist.co/anime/141953",
+    "franchise_id": "mal-group-60568",
+    "weighted_score": 8.72,
+    "total_rating_votes": 7738
   },
   "Mushishi": {
     "image": "/images/anime/457.png",
     "excerpt": "A wandering specialist investigates mysterious life forms called mushi and helps people whose lives intersect with their strange natural world.",
-    "sourceUrl": "https://anilist.co/anime/457"
+    "sourceUrl": "https://anilist.co/anime/457",
+    "franchise_id": "mal-group-457",
+    "weighted_score": 8.63,
+    "total_rating_votes": 736640
   },
   "My Hero Academia": {
     "image": "/images/anime/21459.jpg",
     "excerpt": "A boy born without superpowers pursues his dream of becoming a hero in a society where extraordinary abilities are commonplace.",
-    "sourceUrl": "https://anilist.co/anime/21459"
+    "sourceUrl": "https://anilist.co/anime/21459",
+    "franchise_id": "mal-group-33486",
+    "weighted_score": 8.06,
+    "total_rating_votes": 4794210
   },
   "Ikoku Nikki": {
     "image": "/images/anime/177385.png",
     "excerpt": "A reserved novelist takes in her orphaned teenage niece, and the two learn to live together while navigating grief and unfamiliar responsibilities.",
-    "sourceUrl": "https://anilist.co/anime/177385"
+    "sourceUrl": "https://anilist.co/anime/177385",
+    "franchise_id": "mal-group-58788",
+    "weighted_score": 8.7,
+    "total_rating_votes": 50321
   },
   "Slam Dunk": {
     "image": "/images/anime/170.jpg",
     "excerpt": "A headstrong high school delinquent joins the basketball team to impress a girl and discovers an unexpected passion for the sport.",
-    "sourceUrl": "https://anilist.co/anime/170"
+    "sourceUrl": "https://anilist.co/anime/170",
+    "franchise_id": "mal-group-170",
+    "weighted_score": 8.59,
+    "total_rating_votes": 193216
   },
   "Rurouni Kenshin": {
     "image": "/images/anime/45.png",
     "excerpt": "A wandering former assassin tries to build a peaceful life while enemies from his violent past threaten the people around him.",
-    "sourceUrl": "https://anilist.co/anime/45"
+    "sourceUrl": "https://anilist.co/anime/45",
+    "franchise_id": "mal-group-44",
+    "weighted_score": 8.37,
+    "total_rating_votes": 443838
   },
   "Link Click / Shiguang Dailiren": {
     "image": "/images/anime/126403.png",
     "excerpt": "Two partners enter photographs to investigate clients’ requests, but stepping into captured moments brings dangerous complications.",
-    "sourceUrl": "https://anilist.co/anime/126403"
+    "sourceUrl": "https://anilist.co/anime/126403",
+    "franchise_id": "mal-group-44074",
+    "weighted_score": 8.62,
+    "total_rating_votes": 330410
   },
   "Shouwa Genroku Rakugo Shinjuu": {
     "image": "/images/anime/20972.jpg",
     "excerpt": "An aspiring storyteller apprentices himself to a rakugo master whose artistry is intertwined with decades of friendship, rivalry, and regret.",
-    "sourceUrl": "https://anilist.co/anime/20972"
+    "sourceUrl": "https://anilist.co/anime/20972",
+    "franchise_id": "mal-group-28735",
+    "weighted_score": 8.6,
+    "total_rating_votes": 171369
   },
   "Great Teacher Onizuka": {
     "image": "/images/anime/245.jpg",
     "excerpt": "A former biker gang leader becomes a teacher and uses wildly unconventional methods to reach students who distrust authority.",
-    "sourceUrl": "https://anilist.co/anime/245"
+    "sourceUrl": "https://anilist.co/anime/245",
+    "franchise_id": "mal-group-245",
+    "weighted_score": 8.68,
+    "total_rating_votes": 458670
   },
   "Lord of Mysteries / Guimi Zhi Zhu": {
     "image": "/images/anime/137667.jpg",
     "excerpt": "A man awakens in an unfamiliar identity and investigates occult powers in a world of industrial technology, secret societies, and cosmic threats.",
-    "sourceUrl": "https://anilist.co/anime/137667"
+    "sourceUrl": "https://anilist.co/anime/137667",
+    "franchise_id": "mal-group-49818",
+    "weighted_score": 8.62,
+    "total_rating_votes": 102900
   },
   "Jujutsu Kaisen": {
     "image": "/images/anime/113415.jpg",
     "excerpt": "After an encounter with a powerful curse, a teenager joins sorcerers who battle the monsters born from human negativity.",
-    "sourceUrl": "https://anilist.co/anime/113415"
+    "sourceUrl": "https://anilist.co/anime/113415",
+    "franchise_id": "mal-group-40748",
+    "weighted_score": 8.5,
+    "total_rating_votes": 4148476
   },
   "Demon Slayer": {
     "image": "/images/anime/101922.jpg",
     "excerpt": "Tanjiro becomes a demon hunter after an attack devastates his family, determined to restore his transformed sister’s humanity.",
-    "sourceUrl": "https://anilist.co/anime/101922"
+    "sourceUrl": "https://anilist.co/anime/101922",
+    "franchise_id": "mal-group-38000",
+    "weighted_score": 8.41,
+    "total_rating_votes": 6863037
   },
   "The Dangers in My Heart": {
     "image": "/images/anime/153152.jpg",
     "excerpt": "A withdrawn boy with morbid fantasies discovers an unexpected connection with a popular classmate who is more surprising than she appears.",
-    "sourceUrl": "https://anilist.co/anime/153152"
+    "sourceUrl": "https://anilist.co/anime/153152",
+    "franchise_id": "mal-group-52578",
+    "weighted_score": 8.39,
+    "total_rating_votes": 434597
   },
   "Howl’s Moving Castle": {
     "image": "/images/anime/431.jpg",
     "excerpt": "Cursed with an elderly body, a young hatmaker seeks refuge in a wizard’s wandering castle and becomes entangled in his magical troubles.",
-    "sourceUrl": "https://anilist.co/anime/431"
+    "sourceUrl": "https://anilist.co/anime/431",
+    "franchise_id": "mal-group-431",
+    "weighted_score": 8.67,
+    "total_rating_votes": 1047042
   },
   "Princess Mononoke": {
     "image": "/images/anime/164.jpg",
     "excerpt": "A cursed prince searches for healing and finds himself between an industrial settlement and the forest spirits resisting its expansion.",
-    "sourceUrl": "https://anilist.co/anime/164"
+    "sourceUrl": "https://anilist.co/anime/164",
+    "franchise_id": "mal-group-164",
+    "weighted_score": 8.67,
+    "total_rating_votes": 904510
   },
   "Uma Musume": {
     "image": "/images/anime/98514.jpg",
     "excerpt": "Young horse-girl athletes train at a racing academy, balancing fierce competition, personal dreams, and the friendships that sustain them.",
-    "sourceUrl": "https://anilist.co/anime/98514"
+    "sourceUrl": "https://anilist.co/anime/98514",
+    "franchise_id": "mal-group-42941",
+    "weighted_score": 8.49,
+    "total_rating_votes": 225737
   },
   "Oshi no Ko": {
     "image": "/images/anime/150672.png",
     "excerpt": "An unusual connection to a famous idol draws two siblings into the ambitions, secrets, and darker pressures of show business.",
-    "sourceUrl": "https://anilist.co/anime/150672"
+    "sourceUrl": "https://anilist.co/anime/150672",
+    "franchise_id": "mal-group-52034",
+    "weighted_score": 8.53,
+    "total_rating_votes": 1075519
   },
   "The Legend of Luo Xiaohei": {
     "image": "/images/anime/102663.png",
     "excerpt": "A girl takes in a stray black cat whose supernatural nature brings strange companions and dangerous attention into their lives.",
-    "sourceUrl": "https://anilist.co/anime/102663"
+    "sourceUrl": "https://anilist.co/anime/102663",
+    "franchise_id": "mal-group-40211",
+    "weighted_score": 8.38,
+    "total_rating_votes": 20827
   },
   "To Be Hero X": {
     "image": "/images/anime/156092.jpg",
     "excerpt": "In a world where public trust creates superpowers, heroes compete for status while their strength rises and falls with popular belief.",
-    "sourceUrl": "https://anilist.co/anime/156092"
+    "sourceUrl": "https://anilist.co/anime/156092",
+    "franchise_id": "mal-group-53447",
+    "weighted_score": 8.65,
+    "total_rating_votes": 126666
   },
   "Mushoku Tensei: Jobless Reincarnation": {
     "image": "/images/anime/108465.jpg",
     "excerpt": "Given a new life in a fantasy world, a man grows up as a magically gifted child carrying the memories of his past.",
-    "sourceUrl": "https://anilist.co/anime/108465"
+    "sourceUrl": "https://anilist.co/anime/108465",
+    "franchise_id": "mal-group-39535",
+    "weighted_score": 8.39,
+    "total_rating_votes": 2792616
   },
   "Gurren Lagann": {
     "image": "/images/anime/2001.png",
     "excerpt": "Two young men leave their underground home and join a giant-robot struggle that pushes their dreams far beyond the surface.",
-    "sourceUrl": "https://anilist.co/anime/2001"
+    "sourceUrl": "https://anilist.co/anime/2001",
+    "franchise_id": "mal-group-2001",
+    "weighted_score": 8.61,
+    "total_rating_votes": 1205157
   },
   "Your Lie in April": {
     "image": "/images/anime/20665.png",
     "excerpt": "A pianist silenced by grief meets a spirited violinist who challenges him to rediscover both music and human connection.",
-    "sourceUrl": "https://anilist.co/anime/20665"
+    "sourceUrl": "https://anilist.co/anime/20665",
+    "franchise_id": "mal-group-23273",
+    "weighted_score": 8.64,
+    "total_rating_votes": 1500400
   },
   "Chiikawa": {
     "image": "/images/anime/140842.jpg",
     "excerpt": "Small, expressive friends share food, work, and everyday adventures in a world that mixes cozy pleasures with unexpected dangers.",
-    "sourceUrl": "https://anilist.co/anime/140842"
+    "sourceUrl": "https://anilist.co/anime/140842",
+    "franchise_id": "mal-group-50250",
+    "weighted_score": 8.58,
+    "total_rating_votes": 10541
   },
   "Cyberpunk: Edgerunners": {
     "image": "/images/anime/120377.jpg",
     "excerpt": "A young survivor in a city obsessed with cybernetic upgrades joins a crew of mercenaries and risks everything to find his place.",
-    "sourceUrl": "https://anilist.co/anime/120377"
+    "sourceUrl": "https://anilist.co/anime/120377",
+    "franchise_id": "mal-group-42310",
+    "weighted_score": 8.57,
+    "total_rating_votes": 881597
   },
   "Fate": {
     "image": "/images/anime/10087.png",
     "excerpt": "Mages summon legendary warriors to compete for a wish-granting relic, turning conflicting ideals and ambitions into a deadly supernatural contest.",
-    "sourceUrl": "https://anilist.co/anime/10087"
+    "sourceUrl": "https://anilist.co/anime/10087",
+    "franchise_id": "mal-group-10087",
+    "weighted_score": 8.3,
+    "total_rating_votes": 4415034
   },
   "Mo Dao Zu Shi": {
     "image": "/images/anime/101972.jpg",
     "excerpt": "A feared cultivator returns to life and reconnects with an old acquaintance while unraveling mysteries tied to his turbulent past.",
-    "sourceUrl": "https://anilist.co/anime/101972"
+    "sourceUrl": "https://anilist.co/anime/101972",
+    "franchise_id": "mal-group-37208",
+    "weighted_score": 8.46,
+    "total_rating_votes": 194338
   },
   "Natsume’s Book of Friends": {
     "image": "/images/anime/4081.jpg",
     "excerpt": "A boy who can see spirits inherits a book binding their names and begins returning those names to their rightful owners.",
-    "sourceUrl": "https://anilist.co/anime/4081"
+    "sourceUrl": "https://anilist.co/anime/4081",
+    "franchise_id": "mal-group-4081",
+    "weighted_score": 8.48,
+    "total_rating_votes": 902864
   },
   "Ping Pong the Animation": {
     "image": "/images/anime/20607.jpg",
     "excerpt": "Two childhood friends with contrasting personalities face rivals and expectations as table tennis exposes what competition means to each of them.",
-    "sourceUrl": "https://anilist.co/anime/20607"
+    "sourceUrl": "https://anilist.co/anime/20607",
+    "franchise_id": "mal-group-22135",
+    "weighted_score": 8.63,
+    "total_rating_votes": 209306
   },
   "Heaven Official’s Blessing / Tian Guan Cifu": {
     "image": "/images/anime/113260.jpg",
     "excerpt": "A repeatedly disgraced heavenly official returns to the mortal world to investigate supernatural troubles and rebuild his place among the gods.",
-    "sourceUrl": "https://anilist.co/anime/113260"
+    "sourceUrl": "https://anilist.co/anime/113260",
+    "franchise_id": "mal-group-40730",
+    "weighted_score": 8.46,
+    "total_rating_votes": 141507
   },
   "Death Note": {
     "image": "/images/anime/1535.jpg",
     "excerpt": "A gifted student finds a notebook that can kill and uses it to impose his own justice, drawing a brilliant detective’s attention.",
-    "sourceUrl": "https://anilist.co/anime/1535"
+    "sourceUrl": "https://anilist.co/anime/1535",
+    "franchise_id": "mal-group-1535",
+    "weighted_score": 8.62,
+    "total_rating_votes": 3071214
   },
   "Made in Abyss": {
     "image": "/images/anime/97986.jpg",
     "excerpt": "An aspiring young explorer and a mysterious robot descend into a vast chasm whose wonders conceal increasingly dangerous secrets.",
-    "sourceUrl": "https://anilist.co/anime/97986"
+    "sourceUrl": "https://anilist.co/anime/97986",
+    "franchise_id": "mal-group-34599",
+    "weighted_score": 8.58,
+    "total_rating_votes": 1578142
   },
   "Odd Taxi": {
     "image": "/images/anime/128547.jpg",
     "excerpt": "A solitary taxi driver’s conversations with his passengers gradually connect him to a tangled mystery involving a missing girl.",
-    "sourceUrl": "https://anilist.co/anime/128547"
+    "sourceUrl": "https://anilist.co/anime/128547",
+    "franchise_id": "mal-group-46102",
+    "weighted_score": 8.62,
+    "total_rating_votes": 259144
   },
   "Berserk": {
     "image": "/images/anime/33.jpg",
     "excerpt": "A battle-hardened swordsman navigates brutal warfare and demonic threats in a dark fantasy shaped by ambition, loyalty, and revenge.",
-    "sourceUrl": "https://anilist.co/anime/33"
+    "sourceUrl": "https://anilist.co/anime/33",
+    "franchise_id": "mal-group-33",
+    "weighted_score": 8.48,
+    "total_rating_votes": 606709
   },
   "Look Back": {
     "image": "/images/anime/174788.jpg",
     "excerpt": "Two schoolgirls with very different lives connect through drawing manga, discovering the creative possibilities and emotional costs of their shared passion.",
-    "sourceUrl": "https://anilist.co/anime/174788"
+    "sourceUrl": "https://anilist.co/anime/174788",
+    "franchise_id": "mal-group-58125",
+    "weighted_score": 8.6,
+    "total_rating_votes": 158025
   },
   "Bungo Stray Dogs": {
     "image": "/images/anime/21311.jpg",
     "excerpt": "A young man with an uncontrollable supernatural gift joins an eccentric detective agency that confronts dangerous rivals with abilities of their own.",
-    "sourceUrl": "https://anilist.co/anime/21311"
+    "sourceUrl": "https://anilist.co/anime/21311",
+    "franchise_id": "mal-group-32867",
+    "weighted_score": 8.19,
+    "total_rating_votes": 1465516
   },
   "The Melancholy of Haruhi Suzumiya": {
     "image": "/images/anime/849.png",
     "excerpt": "A skeptical student is drawn into an eccentric classmate’s search for the supernatural, discovering that her club is stranger than it seems.",
-    "sourceUrl": "https://anilist.co/anime/849"
+    "sourceUrl": "https://anilist.co/anime/849",
+    "franchise_id": "mal-group-7311",
+    "weighted_score": 8.6,
+    "total_rating_votes": 334043
   },
   "Rascal Does Not Dream": {
     "image": "/images/anime/101291.jpg",
     "excerpt": "A teenager investigates bizarre phenomena affecting his classmates, beginning with an actress who has become invisible to those around her.",
-    "sourceUrl": "https://anilist.co/anime/101291"
+    "sourceUrl": "https://anilist.co/anime/101291",
+    "franchise_id": "mal-group-37450",
+    "weighted_score": 8.33,
+    "total_rating_votes": 1985147
   },
   "Delicious in Dungeon / Dungeon Meshi": {
     "image": "/images/anime/153518.jpg",
     "excerpt": "An adventuring party returns to a dangerous dungeon to rescue a companion, surviving by cooking the monsters they encounter.",
-    "sourceUrl": "https://anilist.co/anime/153518"
+    "sourceUrl": "https://anilist.co/anime/153518",
+    "franchise_id": "mal-group-52701",
+    "weighted_score": 8.58,
+    "total_rating_votes": 325215
   },
   "Nana": {
     "image": "/images/anime/877.png",
     "excerpt": "Two young women named Nana become roommates in Tokyo as friendship, romance, and musical ambition pull their lives in unexpected directions.",
-    "sourceUrl": "https://anilist.co/anime/877"
+    "sourceUrl": "https://anilist.co/anime/877",
+    "franchise_id": "mal-group-877",
+    "weighted_score": 8.58,
+    "total_rating_votes": 313798
   },
   "Evangelion": {
     "image": "/images/anime/30.jpg",
     "excerpt": "Teenagers pilot enormous biomechanical weapons against mysterious attackers while struggling with isolation, family wounds, and the demands placed upon them.",
-    "sourceUrl": "https://anilist.co/anime/30"
+    "sourceUrl": "https://anilist.co/anime/30",
+    "franchise_id": "mal-group-30",
+    "weighted_score": 8.38,
+    "total_rating_votes": 2923721
   },
   "Wolf Children": {
     "image": "/images/anime/12355.png",
     "excerpt": "A mother raises two children who can become wolves, seeking a home where they can choose how to live with their unusual inheritance.",
-    "sourceUrl": "https://anilist.co/anime/12355"
+    "sourceUrl": "https://anilist.co/anime/12355",
+    "franchise_id": "mal-group-12355",
+    "weighted_score": 8.56,
+    "total_rating_votes": 491753
   },
   "Perfect Blue": {
     "image": "/images/anime/437.jpg",
     "excerpt": "A pop idol’s move into acting becomes a psychological nightmare as stalking, violence, and fractured perceptions threaten her sense of self.",
-    "sourceUrl": "https://anilist.co/anime/437"
+    "sourceUrl": "https://anilist.co/anime/437",
+    "franchise_id": "mal-group-437",
+    "weighted_score": 8.56,
+    "total_rating_votes": 458394
   },
   "Grave of the Fireflies": {
     "image": "/images/anime/578.jpg",
     "excerpt": "Two siblings struggle to survive wartime devastation in Japan, relying on each other as food, shelter, and adult protection disappear.",
-    "sourceUrl": "https://anilist.co/anime/578"
+    "sourceUrl": "https://anilist.co/anime/578",
+    "franchise_id": "mal-group-578",
+    "weighted_score": 8.55,
+    "total_rating_votes": 472720
   },
   "I Want to Eat Your Pancreas": {
     "image": "/images/anime/99750.jpg",
     "excerpt": "A withdrawn student learns that a cheerful classmate is terminally ill, forming a friendship that changes how he approaches his own life.",
-    "sourceUrl": "https://anilist.co/anime/99750"
+    "sourceUrl": "https://anilist.co/anime/99750",
+    "franchise_id": "mal-group-36098",
+    "weighted_score": 8.55,
+    "total_rating_votes": 690429
   },
   "The Tatami Galaxy": {
     "image": "/images/anime/7785.jpg",
     "excerpt": "A dissatisfied university student reexamines his choices through surreal variations of campus life and his search for an ideal experience.",
-    "sourceUrl": "https://anilist.co/anime/7785"
+    "sourceUrl": "https://anilist.co/anime/7785",
+    "franchise_id": "mal-group-7785",
+    "weighted_score": 8.52,
+    "total_rating_votes": 176322
   },
   "Battle Through the Heavens / Doupo Cangqiong": {
     "image": "/images/anime/102464.jpg",
     "excerpt": "A once-promising young fighter seeks to recover his lost abilities and standing in a world where power determines opportunity.",
-    "sourceUrl": "https://anilist.co/anime/102464"
+    "sourceUrl": "https://anilist.co/anime/102464",
+    "franchise_id": "mal-group-38436",
+    "weighted_score": 8.26,
+    "total_rating_votes": 21371
   },
   "Nippon Sangoku": {
     "image": "/images/anime/206914.jpg",
     "excerpt": "After Japan fractures into rival nations, a former agricultural official relies on knowledge and persuasion to pursue reunification.",
-    "sourceUrl": "https://anilist.co/anime/206914"
+    "sourceUrl": "https://anilist.co/anime/206914",
+    "franchise_id": "mal-group-63375",
+    "weighted_score": 8.52,
+    "total_rating_votes": 54899
   },
   "Samurai Champloo": {
     "image": "/images/anime/205.png",
     "excerpt": "A waitress recruits two incompatible swordsmen for a journey across Japan in search of a figure from her past.",
-    "sourceUrl": "https://anilist.co/anime/205"
+    "sourceUrl": "https://anilist.co/anime/205",
+    "franchise_id": "mal-group-205",
+    "weighted_score": 8.52,
+    "total_rating_votes": 697278
   },
   "Revue Starlight": {
     "image": "/images/anime/98658.png",
     "excerpt": "Aspiring stage performers enter mysterious theatrical auditions where friendship, ambition, and their dreams of stardom are put to the test.",
-    "sourceUrl": "https://anilist.co/anime/98658"
+    "sourceUrl": "https://anilist.co/anime/98658",
+    "franchise_id": "mal-group-40664",
+    "weighted_score": 8.52,
+    "total_rating_votes": 11772
   },
   "Bakuman": {
     "image": "/images/anime/7674.png",
     "excerpt": "An aspiring artist and a talented writer team up to create manga, learning how much work it takes to turn ambition into publication.",
-    "sourceUrl": "https://anilist.co/anime/7674"
+    "sourceUrl": "https://anilist.co/anime/7674",
+    "franchise_id": "mal-group-7674",
+    "weighted_score": 8.31,
+    "total_rating_votes": 742741
   },
   "A Record of a Mortal’s Journey to Immortality": {
     "image": "/images/anime/115844.png",
     "excerpt": "An ordinary village boy enters a cultivation sect and must use caution and persistence to survive the dangerous pursuit of immortality.",
-    "sourceUrl": "https://anilist.co/anime/115844"
+    "sourceUrl": "https://anilist.co/anime/115844",
+    "franchise_id": "mal-group-50207",
+    "weighted_score": 8.05,
+    "total_rating_votes": 19831
   },
   "Ghost in the Shell": {
     "image": "/images/anime/43.png",
     "excerpt": "A cybernetic investigator pursues a mysterious hacker in a connected future where altered bodies and memories complicate the meaning of identity.",
-    "sourceUrl": "https://anilist.co/anime/43"
+    "sourceUrl": "https://anilist.co/anime/43",
+    "franchise_id": "mal-group-43",
+    "weighted_score": 8.3,
+    "total_rating_votes": 779832
   },
   "Puella Magi Madoka Magica": {
     "image": "/images/anime/9756.jpg",
     "excerpt": "A teenager is offered a wish in exchange for becoming a magical girl, but warnings suggest the bargain carries a hidden price.",
-    "sourceUrl": "https://anilist.co/anime/9756"
+    "sourceUrl": "https://anilist.co/anime/9756",
+    "franchise_id": "mal-group-9756",
+    "weighted_score": 8.4,
+    "total_rating_votes": 1321482
   },
   "You and I Are Polar Opposites": {
     "image": "/images/anime/184951.jpg",
     "excerpt": "An outgoing girl falls for a quiet, straightforward classmate, challenging her habit of fitting in and her assumptions about romance.",
-    "sourceUrl": "https://anilist.co/anime/184951"
+    "sourceUrl": "https://anilist.co/anime/184951",
+    "franchise_id": "mal-group-60371",
+    "weighted_score": 8.33,
+    "total_rating_votes": 209851
   },
   "Dr. Stone": {
     "image": "/images/anime/105333.jpg",
     "excerpt": "After humanity is petrified for millennia, a science-minded teenager sets out to rebuild civilization from the resources of a transformed world.",
-    "sourceUrl": "https://anilist.co/anime/105333"
+    "sourceUrl": "https://anilist.co/anime/105333",
+    "franchise_id": "mal-group-38691",
+    "weighted_score": 8.22,
+    "total_rating_votes": 3125435
   },
   "Given": {
     "image": "/images/anime/108430.jpg",
     "excerpt": "A quiet boy carrying a guitar joins a band, where music becomes a way to confront grief and develop new emotional connections.",
-    "sourceUrl": "https://anilist.co/anime/108430"
+    "sourceUrl": "https://anilist.co/anime/108430",
+    "franchise_id": "mal-group-39533",
+    "weighted_score": 8.22,
+    "total_rating_votes": 579103
   },
   "Grand Blue": {
     "image": "/images/anime/100922.png",
     "excerpt": "A college freshman moves into his uncle’s seaside dive shop and finds his new social life dominated by an unruly diving club.",
-    "sourceUrl": "https://anilist.co/anime/100922"
+    "sourceUrl": "https://anilist.co/anime/100922",
+    "franchise_id": "mal-group-37105",
+    "weighted_score": 8.45,
+    "total_rating_votes": 656550
   },
   "The Garden of Sinners / Kara no Kyoukai": {
     "image": "/images/anime/2593.jpg",
     "excerpt": "A series of mysterious deaths draws Shiki and her associates into an investigation where supernatural forces disrupt ordinary explanations.",
-    "sourceUrl": "https://anilist.co/anime/2593"
+    "sourceUrl": "https://anilist.co/anime/2593",
+    "franchise_id": "mal-group-3783",
+    "weighted_score": 8.24,
+    "total_rating_votes": 469229
   },
   "A Place Further Than the Universe": {
     "image": "/images/anime/99426.png",
     "excerpt": "Schoolgirls commit to an unlikely Antarctic expedition, turning a distant dream into a journey of courage, friendship, and discovery.",
-    "sourceUrl": "https://anilist.co/anime/99426"
+    "sourceUrl": "https://anilist.co/anime/99426",
+    "franchise_id": "mal-group-35839",
+    "weighted_score": 8.5,
+    "total_rating_votes": 240302
   },
   "Solo Leveling": {
     "image": "/images/anime/151807.png",
     "excerpt": "A famously weak dungeon hunter gains a mysterious ability to grow stronger and begins investigating the system behind his new powers.",
-    "sourceUrl": "https://anilist.co/anime/151807"
+    "sourceUrl": "https://anilist.co/anime/151807",
+    "franchise_id": "mal-group-52299",
+    "weighted_score": 8.27,
+    "total_rating_votes": 1317282
   },
   "Laid-Back Camp": {
     "image": "/images/anime/98444.jpg",
     "excerpt": "Girls with different approaches to camping find friendship through quiet landscapes, outdoor meals, and trips around Mount Fuji.",
-    "sourceUrl": "https://anilist.co/anime/98444"
+    "sourceUrl": "https://anilist.co/anime/98444",
+    "franchise_id": "mal-group-34798",
+    "weighted_score": 8.31,
+    "total_rating_votes": 438394
   },
   "Aria": {
     "image": "/images/anime/477.png",
     "excerpt": "An apprentice gondolier learns her trade in a canal city on a terraformed planet, discovering wonder in daily routines and encounters.",
-    "sourceUrl": "https://anilist.co/anime/477"
+    "sourceUrl": "https://anilist.co/anime/477",
+    "franchise_id": "mal-group-962",
+    "weighted_score": 8.18,
+    "total_rating_votes": 114804
   },
   "Ranking of Kings": {
     "image": "/images/anime/113717.jpg",
     "excerpt": "An underestimated deaf prince befriends a shadow creature and sets out to prove that courage and kindness can define a king.",
-    "sourceUrl": "https://anilist.co/anime/113717"
+    "sourceUrl": "https://anilist.co/anime/113717",
+    "franchise_id": "mal-group-40834",
+    "weighted_score": 8.48,
+    "total_rating_votes": 410675
   },
   "Space Brothers": {
     "image": "/images/anime/12431.png",
     "excerpt": "After losing his job, a man revisits his childhood dream of becoming an astronaut while his younger brother is already pursuing spaceflight.",
-    "sourceUrl": "https://anilist.co/anime/12431"
+    "sourceUrl": "https://anilist.co/anime/12431",
+    "franchise_id": "mal-group-12431",
+    "weighted_score": 8.48,
+    "total_rating_votes": 56474
   },
   "Nichijou": {
     "image": "/images/anime/10165.png",
     "excerpt": "School friends, a child scientist, a robot, and a talking cat turn everyday routines into elaborate bursts of absurd comedy.",
-    "sourceUrl": "https://anilist.co/anime/10165"
+    "sourceUrl": "https://anilist.co/anime/10165",
+    "franchise_id": "mal-group-10165",
+    "weighted_score": 8.47,
+    "total_rating_votes": 408406
   },
   "One Punch Man": {
     "image": "/images/anime/21087.jpg",
     "excerpt": "A hero who defeats every opponent with one punch searches for purpose in a world that rarely recognizes his extraordinary strength.",
-    "sourceUrl": "https://anilist.co/anime/21087"
+    "sourceUrl": "https://anilist.co/anime/21087",
+    "franchise_id": "mal-group-30276",
+    "weighted_score": 8.47,
+    "total_rating_votes": 2459146
   },
   "Renegade Immortal / Xian Ni": {
     "image": "/images/anime/137653.png",
     "excerpt": "An ordinary rural youth pursues cultivation, using determination and ingenuity to overcome limited talent and the dangers on his path.",
-    "sourceUrl": "https://anilist.co/anime/137653"
+    "sourceUrl": "https://anilist.co/anime/137653",
+    "franchise_id": "mal-group-41923",
+    "weighted_score": 8.19,
+    "total_rating_votes": 17295
   },
   "Assassination Classroom": {
     "image": "/images/anime/20755.jpg",
     "excerpt": "A neglected class must assassinate its superhuman teacher before he destroys Earth, even as he becomes their most devoted educator.",
-    "sourceUrl": "https://anilist.co/anime/20755"
+    "sourceUrl": "https://anilist.co/anime/20755",
+    "franchise_id": "mal-group-24833",
+    "weighted_score": 8.23,
+    "total_rating_votes": 2321251
   },
   "Chihayafuru": {
     "image": "/images/anime/10800.png",
     "excerpt": "A girl builds her life around competitive karuta, bringing friends together through a fast-paced card game rooted in classical poetry.",
-    "sourceUrl": "https://anilist.co/anime/10800"
+    "sourceUrl": "https://anilist.co/anime/10800",
+    "franchise_id": "mal-group-10800",
+    "weighted_score": 8.29,
+    "total_rating_votes": 409949
   },
   "Rainbow": {
     "image": "/images/anime/6114.jpg",
     "excerpt": "Young inmates form a protective bond in a brutal postwar reform school, holding onto their hopes of a life beyond its walls.",
-    "sourceUrl": "https://anilist.co/anime/6114"
+    "sourceUrl": "https://anilist.co/anime/6114",
+    "franchise_id": "mal-group-6114",
+    "weighted_score": 8.46,
+    "total_rating_votes": 169016
   },
   "Summer Time Rendering": {
     "image": "/images/anime/129201.png",
     "excerpt": "Returning to his island hometown for a funeral, a young man uncovers suspicious deaths and an increasingly unsettling mystery involving shadows.",
-    "sourceUrl": "https://anilist.co/anime/129201"
+    "sourceUrl": "https://anilist.co/anime/129201",
+    "franchise_id": "mal-group-47194",
+    "weighted_score": 8.46,
+    "total_rating_votes": 304805
   },
   "Witch Hat Atelier": {
     "image": "/images/anime/147105.jpg",
     "excerpt": "A girl who believes magic is beyond her reach witnesses a magician’s secret and discovers an unexpected path toward becoming a witch.",
-    "sourceUrl": "https://anilist.co/anime/147105"
+    "sourceUrl": "https://anilist.co/anime/147105",
+    "franchise_id": "mal-group-51553",
+    "weighted_score": 8.46,
+    "total_rating_votes": 220746
   },
   "The Promised Neverland": {
     "image": "/images/anime/101759.jpg",
     "excerpt": "Children at an apparently idyllic orphanage uncover a terrible secret and must rely on their intelligence and each other to escape.",
-    "sourceUrl": "https://anilist.co/anime/101759"
+    "sourceUrl": "https://anilist.co/anime/101759",
+    "franchise_id": "mal-group-37779",
+    "weighted_score": 8.46,
+    "total_rating_votes": 1421678
   },
   "Yu Yu Hakusho": {
     "image": "/images/anime/392.png",
     "excerpt": "A delinquent’s unexpected act of self-sacrifice gives him a second chance and draws him into investigations of the spirit world.",
-    "sourceUrl": "https://anilist.co/anime/392"
+    "sourceUrl": "https://anilist.co/anime/392",
+    "franchise_id": "mal-group-392",
+    "weighted_score": 8.46,
+    "total_rating_votes": 363717
   },
   "Banana Fish": {
     "image": "/images/anime/100388.jpg",
     "excerpt": "A young gang leader and a visiting Japanese photographer become entangled in a dangerous conspiracy surrounding the words Banana Fish.",
-    "sourceUrl": "https://anilist.co/anime/100388"
+    "sourceUrl": "https://anilist.co/anime/100388",
+    "franchise_id": "mal-group-36649",
+    "weighted_score": 8.45,
+    "total_rating_votes": 423723
   },
   "The Fragrant Flower Blooms with Dignity": {
     "image": "/images/anime/181444.jpg",
     "excerpt": "A gentle boy from a disreputable school meets a girl from its elite neighbor, and their growing bond challenges the divisions around them.",
-    "sourceUrl": "https://anilist.co/anime/181444"
+    "sourceUrl": "https://anilist.co/anime/181444",
+    "franchise_id": "mal-group-59845",
+    "weighted_score": 8.45,
+    "total_rating_votes": 270136
   }
 }
