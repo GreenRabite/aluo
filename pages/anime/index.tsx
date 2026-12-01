@@ -28,6 +28,8 @@ type FormatTitle = {
   url: string;
   rank: number;
   image: string | null;
+  score: number | null;
+  votes: number | null;
 };
 
 type AnimeListEntry = {
@@ -75,6 +77,8 @@ export const getStaticProps: GetStaticProps<AnimePageProps> = async () => {
                 title: entry.title_english || entry.title,
                 url: entry.url,
                 rank: entry.ranking_snapshot.rank,
+                score: entry.score,
+                votes: entry.scored_by,
               }))
               .sort((a, b) => a.rank - b.rank),
           })),
@@ -90,6 +94,55 @@ const voteFormatter = new Intl.NumberFormat("en-US", {
   notation: "compact",
   maximumFractionDigits: 1,
 });
+
+function RatingBreakdown({ score, titles, franchise }: {
+  score: number | null;
+  titles: FormatTitle[];
+  franchise: string;
+}) {
+  return (
+    <Popover placement="bottom-end" isLazy>
+      <PopoverTrigger>
+        <Button variant="link" color="teal.700" fontSize="lg" minH="32px"
+          aria-label={`Show rating breakdown for ${franchise}`}>
+          {score?.toFixed(2) ?? "N/A"}
+          <Box as="span" fontSize="sm" fontWeight="normal" ml={1}>/ 10</Box>
+        </Button>
+      </PopoverTrigger>
+      <PopoverContent width="480px" maxW="calc(100vw - 32px)">
+        <PopoverHeader fontWeight="semibold" pr={8}>{franchise} ratings</PopoverHeader>
+        <PopoverCloseButton />
+        <PopoverBody maxH="320px" overflowY="auto">
+          <Table size="sm" aria-label={`Rating breakdown for ${franchise}`}>
+            <Thead>
+              <Tr>
+                <Th px={2}>Title</Th>
+                <Th px={2} isNumeric>Score</Th>
+                <Th px={2} isNumeric>Votes</Th>
+              </Tr>
+            </Thead>
+            <Tbody>
+              {titles.map((entry) => (
+                <Tr key={entry.id}>
+                  <Td px={2}>
+                    <Link href={entry.url} isExternal color="teal.700" overflowWrap="anywhere">
+                      {entry.title}
+                    </Link>
+                  </Td>
+                  <Td px={2} isNumeric verticalAlign="top">{entry.score?.toFixed(2) ?? "N/A"}</Td>
+                  <Td px={2} isNumeric verticalAlign="top"
+                    title={entry.votes?.toLocaleString("en-US")}>
+                    {entry.votes == null ? "N/A" : voteFormatter.format(entry.votes).replace("K", "k")}
+                  </Td>
+                </Tr>
+              ))}
+            </Tbody>
+          </Table>
+        </PopoverBody>
+      </PopoverContent>
+    </Popover>
+  );
+}
 
 function FormatBadge({ type, titles, franchise }: {
   type: string;
@@ -237,9 +290,9 @@ export default function AnimePage({ anime }: AnimePageProps) {
                 href={sourceUrl}
                 isExternal
                 color="teal.700"
-                minH="44px"
-                display="flex"
-                alignItems="center"
+                justifySelf="start"
+                alignSelf="center"
+                width="fit-content"
                 overflowWrap="anywhere"
                 fontSize={{ base: "md", md: "lg" }}
                 lineHeight="short"
@@ -259,10 +312,11 @@ export default function AnimePage({ anime }: AnimePageProps) {
               <Text fontSize="xs" fontWeight="semibold" color="gray.500" mb={1}>
                 Weighted score
               </Text>
-              <Text fontSize="lg" fontWeight="bold" color="teal.700">
-                {weightedScore?.toFixed(2) ?? "N/A"}
-                <Box as="span" fontSize="sm" fontWeight="normal"> / 10</Box>
-              </Text>
+              <RatingBreakdown
+                score={weightedScore}
+                franchise={title}
+                titles={formats.flatMap((format) => format.titles).sort((a, b) => a.rank - b.rank)}
+              />
               <Text fontSize="xs" color="gray.600" mb={3}>
                 {voteFormatter.format(ratingVotes).replace("K", "k")} rating votes
               </Text>
