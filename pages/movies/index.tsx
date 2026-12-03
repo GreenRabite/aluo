@@ -36,6 +36,8 @@ export const getStaticProps: GetStaticProps<Props> = async () => {
   } };
 };
 
+const PAGE_SIZE = 100;
+
 const compact = (votes: number) => new Intl.NumberFormat("en-US", {
   notation: "compact", maximumFractionDigits: 1,
 }).format(votes).replace("K", "k");
@@ -157,7 +159,7 @@ function FormatBadge({ type, titles, franchise }: {
 export default function MoviesPage({ franchises }: Props) {
   const [query, setQuery] = useState("");
   const [type, setType] = useState("All");
-  const [limit, setLimit] = useState(20);
+  const [limit, setLimit] = useState(PAGE_SIZE);
   const filtered = useMemo(() => franchises.filter(group =>
     (type === "All" || group.titles.some(title => title.type === type)) &&
     [group.name, ...group.titles.map(title => title.title), ...group.genres]
@@ -171,7 +173,7 @@ export default function MoviesPage({ franchises }: Props) {
     const observer = new IntersectionObserver(([entry]) => {
       if (entry.isIntersecting) {
         observer.disconnect();
-        setLimit(count => Math.min(count + 20, filtered.length));
+        setLimit(count => Math.min(count + PAGE_SIZE, filtered.length));
       }
     }, { rootMargin: "200px" });
     observer.observe(target);
@@ -188,9 +190,9 @@ export default function MoviesPage({ franchises }: Props) {
       </Text>
       <Flex gap={3} mt={6} direction={{ base: "column", sm: "row" }}>
         <Input aria-label="Search titles or genres" placeholder="Search titles or genres…" value={query}
-          onChange={event => { setQuery(event.target.value); setLimit(20); }} />
+          onChange={event => { setQuery(event.target.value); setLimit(PAGE_SIZE); }} />
         <Select aria-label="Filter by format" maxW={{ sm: "240px" }} value={type}
-          onChange={event => { setType(event.target.value); setLimit(20); }}>
+          onChange={event => { setType(event.target.value); setLimit(PAGE_SIZE); }}>
           <option value="All">All formats</option><option value="Movie">Includes movies</option><option value="TV">Includes TV</option>
         </Select>
       </Flex>
@@ -241,7 +243,7 @@ export default function MoviesPage({ franchises }: Props) {
         </Text>
         {hasMore && <Box ref={loadMoreRef} mt={3}>
           <Button width={{ base: "full", md: "auto" }} minH="44px"
-            onClick={() => setLimit(count => Math.min(count + 20, filtered.length))}>
+            onClick={() => setLimit(count => Math.min(count + PAGE_SIZE, filtered.length))}>
             Load more movies &amp; TV
           </Button>
         </Box>}

@@ -97,7 +97,7 @@ export const getStaticProps: GetStaticProps<AnimePageProps> = async () => {
   return { props: { anime } };
 };
 
-const PAGE_SIZE = 20;
+const PAGE_SIZE = 100;
 const voteFormatter = new Intl.NumberFormat("en-US", {
   notation: "compact",
   maximumFractionDigits: 1,
