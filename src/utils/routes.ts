@@ -21,3 +21,5 @@ export const resumeRoute = () => {
 export const animeRoute = () => {
   return `${baseRoute()}/anime`;
 };
+
+export const moviesRoute = () => `${baseRoute()}/movies`;

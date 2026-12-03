@@ -4,7 +4,7 @@ import {
   ModalContent, ModalFooter, ModalHeader, ModalOverlay, Text,
 } from "@chakra-ui/react";
 
-type Cover = { id: number; title: string; url: string; image: string | null };
+type Cover = { id: number | string; title: string; url: string; image: string | null };
 
 type Props = { title: string; image: string | null; covers: Cover[] };
 

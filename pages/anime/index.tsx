@@ -1,9 +1,12 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import Head from "next/head";
 import {
   Box,
   Button,
   Heading,
+  Input,
+  Select,
+  Flex,
   Link,
   Popover,
   PopoverTrigger,
@@ -41,6 +44,7 @@ type AnimeListEntry = {
   formats: { type: string; titles: FormatTitle[] }[];
   weightedScore: number | null;
   ratingVotes: number;
+  searchText: string;
 };
 
 type AnimePageProps = { anime: AnimeListEntry[] };
@@ -84,6 +88,10 @@ export const getStaticProps: GetStaticProps<AnimePageProps> = async () => {
           })),
         weightedScore: franchise.weighted_score,
         ratingVotes: franchise.total_rating_votes,
+        searchText: [franchise.name, presentation?.title, ...franchise.anime.flatMap(entry => [
+          entry.title, entry.title_english, entry.title_japanese, ...entry.title_synonyms,
+          ...entry.genres.map(genre => genre.name),
+        ])].filter(Boolean).join("\n").toLowerCase(),
       };
     });
   return { props: { anime } };
@@ -225,8 +233,15 @@ function FormatBadge({ type, titles, franchise }: {
 
 export default function AnimePage({ anime }: AnimePageProps) {
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [query, setQuery] = useState("");
+  const [format, setFormat] = useState("All");
+  const availableFormats = useMemo(() => [...new Set(anime.flatMap(entry => entry.formats.map(item => item.type)))].sort(), [anime]);
+  const filtered = useMemo(() => anime.map((entry, index) => ({ ...entry, index })).filter(entry =>
+    entry.searchText.includes(query.trim().toLowerCase()) &&
+    (format === "All" || entry.formats.some(item => item.type === format))
+  ), [anime, query, format]);
   const loadMoreRef = useRef<HTMLDivElement>(null);
-  const hasMore = visibleCount < anime.length;
+  const hasMore = visibleCount < filtered.length;
 
   useEffect(() => {
     const target = loadMoreRef.current;
@@ -237,13 +252,13 @@ export default function AnimePage({ anime }: AnimePageProps) {
     const observer = new IntersectionObserver(([entry]) => {
       if (entry.isIntersecting) {
         observer.disconnect();
-        setVisibleCount((count) => Math.min(count + PAGE_SIZE, anime.length));
+        setVisibleCount((count) => Math.min(count + PAGE_SIZE, filtered.length));
       }
     });
 
     observer.observe(target);
     return () => observer.disconnect();
-  }, [hasMore, visibleCount, anime.length]);
+  }, [hasMore, visibleCount, filtered]);
 
   return (
     <Box as="main" px={{ base: 4, md: 8 }} py={{ base: 6, md: 12 }} maxW="1200px" mx="auto">
@@ -256,8 +271,21 @@ export default function AnimePage({ anime }: AnimePageProps) {
       <Text fontSize="sm" color="gray.600" mb={6}>
         Scores are weighted by rating votes across each franchise’s entries in the top 1,000.
       </Text>
+      <Flex gap={3} mb={3} direction={{ base: "column", sm: "row" }}>
+        <Input aria-label="Search titles or genres" placeholder="Search titles or genres…" value={query}
+          onChange={event => { setQuery(event.target.value); setVisibleCount(PAGE_SIZE); }} />
+        <Select aria-label="Filter by format" maxW={{ sm: "240px" }} value={format}
+          onChange={event => { setFormat(event.target.value); setVisibleCount(PAGE_SIZE); }}>
+          <option value="All">All formats</option>
+          {availableFormats.map(type => <option key={type} value={type}>Includes {type}</option>)}
+        </Select>
+      </Flex>
+      <Text fontSize="sm" color="gray.600" mb={6}>
+        {filtered.length} results{format !== "All" ? " · Scores include all titles in each franchise" : ""}
+      </Text>
+      {filtered.length === 0 && <Text py={6}>No matching titles. Try another search or format.</Text>}
       <Box as="ol" aria-labelledby="anime-heading" listStyleType="none" m={0} p={0}>
-        {anime.slice(0, visibleCount).map(({ id, title, image, excerpt, sourceUrl, formats, weightedScore, ratingVotes }, index) => (
+        {filtered.slice(0, visibleCount).map(({ id, title, image, excerpt, sourceUrl, formats, weightedScore, ratingVotes, index }) => (
           <Box
             as="li"
             key={id}
@@ -331,7 +359,7 @@ export default function AnimePage({ anime }: AnimePageProps) {
       </Box>
       <Box mt={6} textAlign="center">
         <Text role="status" fontSize="sm" color="gray.600">
-          Showing {Math.min(visibleCount, anime.length)} of {anime.length} entries
+          Showing {Math.min(visibleCount, filtered.length)} of {filtered.length} entries
         </Text>
         {hasMore && (
           <Box ref={loadMoreRef} mt={3}>
@@ -339,7 +367,7 @@ export default function AnimePage({ anime }: AnimePageProps) {
               width={{ base: "full", md: "auto" }}
               minH="44px"
               onClick={() =>
-                setVisibleCount((count) => Math.min(count + PAGE_SIZE, anime.length))
+                setVisibleCount((count) => Math.min(count + PAGE_SIZE, filtered.length))
               }
             >
               Load more anime
