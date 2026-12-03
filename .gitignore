@@ -25,3 +25,6 @@ yarn-error.log*
 next-env.d.ts
 dist
 .next-dev
+
+# Local TMDB credentials (source manually; never expose to the browser)
+/.env.tmdb.local

@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import Head from "next/head";
 import type { GetStaticProps } from "next";
 import {
-  Box, Button, Heading, Input, Link, Select, Text, Flex,
+  Box, Button, Heading, Image, Input, Link, Select, Text, Flex,
   Popover, PopoverTrigger, PopoverContent, PopoverHeader, PopoverCloseButton,
   PopoverBody, Table, Thead, Tbody, Tr, Th, Td,
 } from "@chakra-ui/react";
@@ -25,11 +25,11 @@ export const getStaticProps: GetStaticProps<Props> = async () => {
     franchises: data.franchises.map(group => ({
       id: group.franchise_id, name: group.name, score: group.weighted_score,
       votes: group.total_rating_votes, reason: group.grouping_reason,
-      synopsis: (group.titles[0].synopsis ?? "").slice(0, 280),
+      synopsis: (group.titles.find(title => title.synopsis)?.synopsis ?? "").slice(0, 280),
       genres: [...new Set(group.titles.flatMap(title => title.genres))],
       titles: group.titles.map(title => ({
         id: title.imdb_id, title: title.title, url: title.url, image: title.image_url,
-        type: title.type, rank: title.chart_rank, year: title.year,
+        type: title.type, rank: title.selection_rank, year: title.year,
         score: title.score, votes: title.scored_by,
       })),
     })),
@@ -59,7 +59,7 @@ function Breakdown({ group }: { group: Franchise }) {
         <PopoverBody maxH="400px" overflow="auto">
           <Text fontSize="sm" mb={3}>{group.reason}</Text>
           <Table size="sm" aria-label={`Titles in ${group.name}`}>
-            <Thead><Tr><Th>Title</Th><Th>Chart rank</Th><Th isNumeric>Score</Th><Th isNumeric>Votes</Th></Tr></Thead>
+            <Thead><Tr><Th>Title</Th><Th>Catalog rank</Th><Th isNumeric>Score</Th><Th isNumeric>Votes</Th></Tr></Thead>
             <Tbody>{titles.map(title => (
               <Tr key={title.id}>
                 <Td><Link href={title.url} isExternal color="teal.700">{title.title}</Link>
@@ -132,7 +132,7 @@ function FormatBadge({ type, titles, franchise }: {
             <Table size="sm" aria-label={`${type} titles for ${franchise}`}>
               <Thead>
                 <Tr>
-                  <Th px={2} whiteSpace="nowrap">Original rank</Th>
+                  <Th px={2} whiteSpace="nowrap">Catalog rank</Th>
                   <Th px={2}>Title</Th>
                 </Tr>
               </Thead>
@@ -182,7 +182,7 @@ export default function MoviesPage({ franchises }: Props) {
 
   return (
     <Box as="main" maxW="1200px" mx="auto" px={{ base: 4, md: 8 }} py={{ base: 6, md: 12 }}>
-      <Head><title>Movies &amp; TV | Rabite</title><meta name="description" content="Explore IMDb's Top 250 movies and TV shows, grouped by franchise with vote-weighted ratings." /></Head>
+      <Head><title>Movies &amp; TV | Rabite</title><meta name="description" content="Explore highly rated movies and TV shows with at least 20,000 IMDb rating votes, grouped by franchise with vote-weighted ratings." /></Head>
       <Link href="/" color="teal.700">← Home</Link>
       <Heading as="h1" id="movies-heading" size={{ base: "xl", md: "2xl" }} mt={6}>Movies &amp; TV</Heading>
       <Text mt={3} fontSize="sm" color="gray.600">
@@ -211,7 +211,7 @@ export default function MoviesPage({ franchises }: Props) {
               <Box display="grid"
                 gridTemplateColumns={{ base: "64px minmax(0, 1fr)", md: "72px minmax(0, 1fr)" }}
                 columnGap={4} rowGap={3} alignItems="start" minW={0}>
-                <AnimeCoverGallery title={group.name} image={group.titles[0].image} covers={group.titles} />
+                <AnimeCoverGallery title={group.name} image={group.titles.find(title => title.image)?.image ?? null} covers={group.titles} />
                 <Link href={group.titles[0].url} isExternal color="teal.700"
                   justifySelf="start" alignSelf="center" width="fit-content" overflowWrap="anywhere"
                   fontSize={{ base: "md", md: "lg" }} lineHeight="short">
@@ -247,6 +247,16 @@ export default function MoviesPage({ franchises }: Props) {
             Load more movies &amp; TV
           </Button>
         </Box>}
+      </Box>
+      <Box as="footer" mt={8} fontSize="sm" color="gray.600" textAlign="center" aria-label="Metadata credits">
+        <Link href="https://www.themoviedb.org" isExternal display="inline-block" aria-label="The Movie Database">
+          <Image src="/images/tmdb-logo.svg" alt="TMDB" width="100px" height="auto" mx="auto" />
+        </Link>
+        <Text mt={2}>This product uses the TMDB API but is not endorsed or certified by TMDB.</Text>
+        <Text mt={2}>
+          Additional TV metadata from <Link href="https://www.tvmaze.com" isExternal color="teal.700">TVmaze</Link>
+          {" · "}<Link href="https://creativecommons.org/licenses/by-sa/4.0/" isExternal color="teal.700">CC BY-SA</Link>
+        </Text>
       </Box>
     </Box>
   );
